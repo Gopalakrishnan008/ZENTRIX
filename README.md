@@ -3,9 +3,9 @@
 <!-- ====================================================== -->
 
 <div align="center">
-<center>
-<img src="static/logo.png" width="130" alt="ZENTRIX Logo">
-</center>
+<p align="center">
+  <img src="static/logo.png" width="150" alt="ZENTRIX Logo">
+</p>
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=38&duration=1800&pause=700&color=00E5FF&center=true&vCenter=true&width=700&height=80&lines=ZENTRIX;CYBER+DEFENSE+SYSTEM;THREAT+INTELLIGENCE" alt="Animated ZENTRIX title">
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=19&duration=2200&pause=700&color=00E6B8&center=true&vCenter=true&width=700&height=50&lines=SEE+THREATS.+STOP+ATTACKS.+STAY+SECURE.;SMART+CYBERSECURITY+PLATFORM.;YOUR+DIGITAL+DEFENSE+STARTS+HERE." alt="Animated ZENTRIX tagline">
