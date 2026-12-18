@@ -57,11 +57,14 @@ from modules.threat_engine import evaluate_threats
 # ── Application setup ─────────────────────────────────────────────────────────
 
 app = Flask(__name__)
-app.config["SECRET_KEY"]          = SECRET_KEY
+app.config["SECRET_KEY"]          = os.environ.get("SECRET_KEY")
 app.config["UPLOAD_FOLDER"]       = UPLOAD_FOLDER
 app.config["REPORT_FOLDER"]       = REPORT_FOLDER
 app.config["MAX_CONTENT_LENGTH"]  = MAX_CONTENT_LENGTH
 app.config["WTF_CSRF_TIME_LIMIT"] = 3600  # 1 hour
+app.config["WTF_CSRF_ENABLED"] = True
+app.config["SESSION_COOKIE_SECURE"] = True
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
 
 csrf = CSRFProtect(app)
 
