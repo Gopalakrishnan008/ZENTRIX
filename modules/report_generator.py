@@ -1,4 +1,3 @@
-
 import os
 import html
 from datetime import datetime
@@ -502,10 +501,14 @@ def create_data_table(records, styles, empty_message="No records available."):
 
     if not records:
 
-        return Paragraph(
-            clean(empty_message),
-            styles["ZSmall"]
-        )
+        # Always return a list: callers use story.extend(...)
+        return [
+            Paragraph(
+                clean(empty_message),
+                styles["ZSmall"]
+            ),
+            Spacer(1, 8)
+        ]
 
     # Determine table columns
     keys = []
